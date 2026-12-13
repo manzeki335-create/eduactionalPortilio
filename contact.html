@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zeki | Contact</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #0b1120;
+    color: #fff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #111a2e;
+    border-bottom: 1px solid #26334c;
+}
+
+nav {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Outfit', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #38bdf8;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* CONTACT */
+
+.contact-section {
+    padding: 80px 0;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.heading small {
+    color: #38bdf8;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.heading h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 46px;
+    margin: 15px 0;
+}
+
+.heading h1 span {
+    color: #38bdf8;
+}
+
+.heading p {
+    color: #94a3b8;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 30px;
+}
+
+.contact-info,
+.contact-form {
+    background: #111a2e;
+    border: 1px solid #26334c;
+    border-radius: 15px;
+    padding: 35px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    font-family: 'Outfit', sans-serif;
+    margin-bottom: 20px;
+}
+
+.contact-info > p {
+    color: #94a3b8;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info-icon {
+    width: 48px;
+    height: 48px;
+    background: #172b46;
+    color: #38bdf8;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.info-item small {
+    display: block;
+    color: #94a3b8;
+    margin-bottom: 5px;
+}
+
+.info-item strong,
+.info-item a {
+    color: white;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+/* FORM */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: 600;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 14px;
+    background: #0b1120;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #38bdf8;
+}
+
+.input-group textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.send-button {
+    width: 100%;
+    padding: 15px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.send-button:hover {
+    background: #0369a1;
+}
+
+.send-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#formStatus {
+    display: none;
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 8px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+#formStatus.success {
+    display: block;
+    color: #6ee7b7;
+    background: #064e3b;
+}
+
+#formStatus.error {
+    display: block;
+    color: #fecaca;
+    background: #7f1d1d;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111a2e;
+    border-top: 1px solid #26334c;
+    padding: 30px 0;
+    text-align: center;
+    color: #94a3b8;
+}
+
+footer p {
+    margin: 12px 0;
+}
+
+.socials {
+    margin: 18px 0;
+}
+
+.socials a {
+    color: #38bdf8;
+    font-size: 22px;
+    margin: 0 12px;
+}
+
+/* MOBILE */
+
+@media(max-width: 850px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #111a2e;
+        flex-direction: column;
+        padding: 25px;
+        z-index: 10;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+@media(max-width: 500px) {
+    .heading h1 {
+        font-size: 34px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+<nav class="container">
+    <a href="index.html" class="logo">
+        Zeki<span>.</span>
+    </a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- CONTACT SECTION -->
+<main>
+<section class="contact-section">
+<div class="container">
+
+    <div class="heading">
+        <small>GET IN TOUCH</small>
+        <h1>Let's <span>Connect</span></h1>
+        <p>
+            Feel free to contact me.
+            I would love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-container">
+
+        <!-- CONTACT INFORMATION -->
+        <div class="contact-info">
+            <h2>Let's talk about your ideas.</h2>
+            <p>
+                Have a project, question or opportunity?
+                Send me a message and let's connect.
+            </p>
+
+            <div class="info-item">
+                <div class="info-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                    <small>Email Address</small>
+                    <strong>manzeki335@gmail.com</strong>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">
+                    <i class="fas fa-location-dot"></i>
+                </div>
+                <div>
+                    <small>Location</small>
+                    <strong>Ethiopia</strong>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div>
+                    <small>Phone Number</small>
+                    <a href="tel:+251925897987">+251 925897987</a>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div>
+                    <small>Interest</small>
+                    <strong>Technology & Development</strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <form id="contactForm" class="contact-form">
+            <h2>Send Me a Message</h2>
+
+            <div class="input-group">
+                <label for="name">Your Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">Your Email</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label for="title">Subject</label>
+                <input
+                    type="text"
+                    id="title"
+                    name="title"
+                    placeholder="Enter subject"
+                    required>
+            </div>
+
+            <div class="input-group">
+                <label for="message">Your Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Write your message here..."
+                    required></textarea>
+            </div>
+
+            <input type="hidden" name="time" id="time">
+
+            <button type="submit" class="send-button" id="sendButton">
+                <i class="fas fa-paper-plane"></i>
+                Send Message
+            </button>
+
+            <p id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+    </div>
+
+</div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <a href="index.html" class="logo">
+        Zeki<span>.</span>
+    </a>
+
+    <p>Designed with passion by Zeki.</p>
+
+    <div class="socials">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook"></i>
+        </a>
+    </div>
+
+    <p>
+        &copy; <span id="year"></span>
+        Zeki. All Rights Reserved.
+    </p>
+</div>
+</footer>
+
+<!-- EMAILJS LIBRARY -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+<!-- JAVASCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    // 1. EMAILJS CONFIGURATION
+    const EMAILJS_PUBLIC_KEY = "g44NTbgzsxoZbtK4J";
+    const EMAILJS_SERVICE_ID = "service_957uu4d";
+    const EMAILJS_TEMPLATE_ID = "template_rytva3k";
+
+    if (typeof emailjs !== "undefined") {
+        emailjs.init({
+            publicKey: EMAILJS_PUBLIC_KEY
+        });
+    }
+
+    // 2. MOBILE MENU
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    if (menuBtn && navLinks) {
+        menuBtn.addEventListener("click", function () {
+            navLinks.classList.toggle("show");
+        });
+    }
+
+    // 3. CURRENT YEAR
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+    }
+
+    // 4. CONTACT FORM
+    const contactForm = document.getElementById("contactForm");
+    const sendButton = document.getElementById("sendButton");
+    const formStatus = document.getElementById("formStatus");
+
+    function showStatus(text, type) {
+        formStatus.textContent = text;
+        formStatus.className = type; // "success" or "error"
+        formStatus.style.display = "block";
+    }
+
+    if (contactForm && sendButton && formStatus) {
+        contactForm.addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            if (sendButton.disabled) return;
+
+            if (typeof emailjs === "undefined") {
+                showStatus(
+                    "Email service could not load. Please check your internet connection and refresh.",
+                    "error"
+                );
+                return;
+            }
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const title = document.getElementById("title").value.trim();
+            const message = document.getElementById("message").value.trim();
+            const time = new Date().toLocaleString();
+
+            if (!name || !email || !title || !message) {
+                showStatus("Please complete all fields.", "error");
+                return;
+            }
+
+            document.getElementById("time").value = time;
+
+            sendButton.disabled = true;
+            sendButton.innerHTML =
+                '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+            formStatus.className = "";
+            formStatus.style.display = "none";
+
+            // Include common variable aliases so EmailJS template fields always populate
+            const templateParams = {
+                name: name,
+                from_name: name,
+                user_name: name,
+                email: email,
+                from_email: email,
+                user_email: email,
+                reply_to: email,
+                title: title,
+                subject: title,
+                message: message,
+                time: time
+            };
+
+            try {
+                const response = await emailjs.send(
+                    EMAILJS_SERVICE_ID,
+                    EMAILJS_TEMPLATE_ID,
+                    templateParams,
+                    { publicKey: EMAILJS_PUBLIC_KEY }
+                );
+
+                console.log("Email sent successfully:", response);
+
+                showStatus(
+                    "Your message has been sent successfully! Thank you for contacting me.",
+                    "success"
+                );
+
+                contactForm.reset();
+
+            } catch (error) {
+                console.error("EmailJS error:", error);
+
+                const errorMessage =
+                    error?.text || error?.message || "Unable to send your message.";
+
+                showStatus("Email sending failed: " + errorMessage, "error");
+
+            } finally {
+                sendButton.disabled = false;
+                sendButton.innerHTML =
+                    '<i class="fas fa-paper-plane"></i> Send Message';
+            }
+        });
+    }
+
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zeki's Education page.">
+    <title>Zeki | Education</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">Zeki<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="education.html" class="nav-link active">Education</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-button">Let's Talk <i class="fas fa-arrow-up-right-from-square"></i></a>
+    </nav>
+</header>
+<main>
+<section class="section section-dark" id="education">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">MY ACADEMIC JOURNEY</span>
+            <h2>My <span class="gradient-text">Education</span></h2>
+            <p>My academic background and learning experience.</p>
+        </div>
+
+        <div class="timeline">
+
+            <div class="timeline-item reveal">
+                <div class="timeline-icon">
+                    <i class="fas fa-university"></i>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="timeline-date">CURRENT</span>
+                    <h3>Debre Markos University</h3>
+                    <h4>Bachelor's Degree in Software Engineering</h4>
+                    <p>
+                        Learning programming, software engineering,
+                        mobile application development, databases,
+                        and computer technologies.
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+
+                <div class="timeline-card">
+                    <span class="timeline-date">PREVIOUS</span>
+                    <h3>Secondary Education</h3>
+                    <h4>School Education</h4>
+                    <p>
+                        Developed the academic foundation and
+                        essential knowledge needed for higher education.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+</main>
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="index.html" class="logo">Zeki<span>.</span></a>
+        <p>Designed with passion by Zeki.</p>
+        <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>© <span id="year"></span> Zeki. All Rights Reserved.</p>
+    </div>
+</footer>
+<button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>

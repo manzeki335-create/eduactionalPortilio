@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zekarias Manaye curriculum vitae.">
+    <title>Zeki | CV</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="cv-page">
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">Zeki<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link active">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-button">Let's Talk <i class="fas fa-arrow-up-right-from-square"></i></a>
+    </nav>
+</header>
+<main>
+<section class="section" id="cv">
+    <div class="container">
+        <div class="cv-actions reveal">
+            <a class="btn btn-primary" href="cv.pdf" download="Zekarias-Manaye-CV.pdf">
+                <i class="fas fa-download"></i> Download CV (PDF)
+            </a>
+        </div>
+
+        <article class="cv-document reveal">
+            <header class="cv-header">
+                <h1>Zekarias Manaye</h1>
+                <div class="cv-header-main">
+                    <div class="cv-contact">
+                        <p class="cv-role">Software Engineering Student | Aspiring Software Developer</p>
+                        <p>Debre Markos University | Ethiopia</p>
+                        <p><a href="tel:+251925897987">+251 925897987</a> | <a href="index.html">Portfolio</a></p>
+                    </div>
+                    <img src="images/z1.png" alt="Zekarias Manaye">
+                </div>
+            </header>
+
+            <section class="cv-section cv-profile-summary">
+                <h2>Professional Summary</h2>
+                <p>
+                    Software Engineering student at Debre Markos University with interests in programming,
+                    web and mobile development, and database systems. Motivated to keep learning and build
+                    useful digital solutions.
+                </p>
+            </section>
+
+            <section class="cv-section cv-education">
+                <h2>Education</h2>
+                <div class="cv-entry">
+                    <strong>Debre Markos University</strong>
+                    <span>Bachelor's Degree in Software Engineering | Currently studying</span>
+                </div>
+                <div class="cv-entry">
+                    <strong>Secondary Education</strong>
+                    <span>Completed</span>
+                </div>
+            </section>
+
+            <section class="cv-section cv-skills">
+                <h2>Technical Skills</h2>
+                <div class="cv-skill-row">
+                    <strong>Programming</strong>
+                    <span>Python, Java, JavaScript, C# and Kotlin</span>
+                </div>
+                <div class="cv-skill-row">
+                    <strong>Web Development</strong>
+                    <span>HTML5 and CSS3</span>
+                </div>
+                <div class="cv-skill-row">
+                    <strong>Databases &amp; Tools</strong>
+                    <span>Database management, Git and GitHub</span>
+                </div>
+                <div class="cv-skill-row">
+                    <strong>Digital Learning</strong>
+                    <span>E-learning</span>
+                </div>
+            </section>
+
+            <section class="cv-section cv-projects">
+                <h2>Selected Projects</h2>
+                <div class="cv-entry">
+                    <strong>Personal Portfolio — HTML, CSS and JavaScript</strong>
+                    <p>A website introducing my background, education, skills and development work.</p>
+                </div>
+                <div class="cv-entry">
+                    <strong>Banking Management System</strong>
+                    <p>A system concept for organizing customer accounts, transactions and banking records.</p>
+                </div>
+                <div class="cv-entry">
+                    <strong>Basic Music Player — HTML, CSS and JavaScript</strong>
+                    <p>A simple music player with a track display and basic playback controls.</p>
+                </div>
+                <div class="cv-entry">
+                    <strong>ATM Management System — C#</strong>
+                    <p>A project simulating ATM operations and basic account transactions.</p>
+                </div>
+            </section>
+
+            <section class="cv-section cv-certificate">
+                <h2>Training &amp; Certificates</h2>
+                <div class="cv-entry">
+                    <strong>Artificial Intelligence Fundamentals</strong>
+                    <span>Nanodegree Program Completion</span>
+                </div>
+            </section>
+        </article>
+    </div>
+</section>
+</main>
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="index.html" class="logo">Zeki<span>.</span></a>
+        <p>Designed with passion by Zeki.</p>
+        <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>© <span id="year"></span> Zeki. All Rights Reserved.</p>
+    </div>
+</footer>
+<button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>

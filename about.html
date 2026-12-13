@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zeki's About page.">
+    <title>Zeki | About</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">Zeki<span>.</span></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link active">About</a></li>
+            <li><a href="education.html" class="nav-link">Education</a></li>
+            <li><a href="skills.html" class="nav-link">Skills</a></li>
+            <li><a href="projects.html" class="nav-link">Projects</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-button">Let's Talk <i class="fas fa-arrow-up-right-from-square"></i></a>
+    </nav>
+</header>
+<main>
+<section class="section" id="about">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <span class="section-label">DISCOVER MY STORY</span>
+            <h2>About <span class="gradient-text">Me</span></h2>
+            <p>Get to know me, my interests and my ambitions.</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-image reveal">
+                <div class="about-image-frame">
+                    <img src="images/z1.png" alt="Zeki portrait">
+                </div>
+
+                <div class="experience-tag">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>Learning every day</span>
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+
+                <span class="mini-label">WHO AM I?</span>
+
+                <h3>
+                    Passionate about technology and
+                    <span class="gradient-text">innovation.</span>
+                </h3>
+
+                <p>
+                    My name is Zekarias Manaye. I am a student with a strong
+                    interest in computer science and technology.
+                    I enjoy learning programming and discovering
+                    how modern software applications are created.
+                </p>
+
+                <p>
+                    I am interested in web development, mobile
+                    application development, database systems and
+                    software engineering. My ambition is to become
+                    a skilled developer who creates useful solutions
+                    for real-world problems.
+                </p>
+
+                <div class="about-details">
+
+                    <div class="detail-item">
+                        <i class="fas fa-user"></i>
+                        <div>
+                            <small>Name</small>
+                            <strong>Zekarias Manaye</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <div>
+                            <small>Occupation</small>
+                            <strong>Student</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <i class="fas fa-code"></i>
+                        <div>
+                            <small>Interest</small>
+                            <strong>Software Development</strong>
+                        </div>
+                    </div>
+
+                    <div class="detail-item">
+                        <i class="fas fa-bullseye"></i>
+                        <div>
+                            <small>Career Goal</small>
+                            <strong>Software Developer</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="about-actions">
+                    <a href="contact.html" class="btn btn-primary">
+                        Let's Connect <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="cv.html" class="btn btn-outline">
+                        <i class="fas fa-file-lines"></i> View CV
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="footer">
+    <div class="container footer-content">
+        <a href="index.html" class="logo">Zeki<span>.</span></a>
+        <p>Designed with passion by Zeki.</p>
+        <div class="footer-socials">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+        <p>© <span id="year"></span> Zeki. All Rights Reserved.</p>
+    </div>
+</footer>
+<button id="backToTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+<script src="script.js"></script>
+</body>
+</html>
